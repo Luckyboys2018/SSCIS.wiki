@@ -5,7 +5,7 @@ Nástroj pro jednoduché sestavování měsíčních služeb Student Support Cen
 ## Povinné požadavky:
 Propojení aplikace se systémem Orion.
 ## Výběr technologie: 
-## Volný výběr technologie (WordPress, .NET, ASP)
+ Volný výběr technologie (WordPress, .NET, ASP)
 ## Specifikace aplikace: 
 ### Funkce aplikace: 
 - registrace nových tutorů (jméno, příjmení, seznam vyučovaných předmětů, známky z těchto předmětů (volitelné))
