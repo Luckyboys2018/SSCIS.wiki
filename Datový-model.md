@@ -1,1 +1,1 @@
-![Data model diagram](https://afs.zcu.cz/?path=/afs/zcu.cz/users/h/hachaf/home/SSCIS/EntityDesignerDiagram.png)
+![Data model diagram](http://www.home.zcu.cz/~hachaf/SSCIS/EntityDesignerDiagram.png)
