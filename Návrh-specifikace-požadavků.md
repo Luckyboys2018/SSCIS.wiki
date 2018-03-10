@@ -5,14 +5,14 @@ Nástroj pro jednoduché sestavování měsíčních služeb Student Support Cen
 ## Povinné požadavky:
 Propojení aplikace se systémem Orion.
 ## Výběr technologie: 
- Volný výběr technologie (WordPress, .NET, ASP)
+ Volný výběr technologie - .NET, ASP
 ## Specifikace aplikace: 
 ### Funkce aplikace: 
 - registrace nových tutorů (jméno, příjmení, seznam vyučovaných předmětů, známky z těchto předmětů (volitelné))
 - odeslání notifikace emailem správci ve chvíli obdržení nové registrace
 - odeslání notifikace emailem tutorovi ve chvíli schválení jeho registrace správcem
 - automatické navržení rozvrhu 
-(specifikace podmínek rozvrhu: nekonfliktnost, rovnoměrné rozložení předmětů během týdne, co největší pokrytí rozvrhu)
+(specifikace podmínek rozvrhu: nekonfliktnost, rovnoměrné rozložení předmětů během týdne, co největší pokrytí rozvrhu, s ohledem na přednášky z daných předmětů)
 - automatické zviditelnění rozvrhu po schválení rozvrhových akcí správcem
 - viditelnost rozvrhu i pro nepřihlášené uživatele
 - viditelnost neschválených rozvrhových akcí (= extra lekcí) pouze po přihlášení??
