@@ -25,7 +25,7 @@ Stávající webové stránky Student Support Centra: http://ssc.fav.zcu.cz/
 ### 2.1 Kontext systému
 Systém nahradí stávající statické webové stránky SSC. Obsah těchto webových stránek se přesune do nového systému.
 
-![Kontextový diagram](http://www.home.zcu.cz/~hachaf/SSCIS/context_diagram.png)
+![Kontextový diagram](http://www.home.zcu.cz/~hachaf/SSCIS/context_diagram_2.png)
 
 ### 2.2 Funkce produktu
 * správa uživatelských rolí
@@ -94,7 +94,7 @@ V systému je možné evidovat zpětnou vazbu doučovaných studentů a sledovat
 Systém rozlišuje 3 různé role přihlášených uživatelů a nepřihlášené uživatele. Každému typu uživatelů přísluší různé případy užití.
 Jednotlivé případy užití systému jsou popsány v dokumentu Případy užití.
 
-![Diagram případů užití](http://www.home.zcu.cz/~hachaf/SSCIS/uc_diagram.png)
+![Diagram případů užití](http://www.home.zcu.cz/~hachaf/SSCIS/uc_diagram_2.png)
  
 ## 4. Požadavky na vnější rozhraní
 ### 4.1 Uživatelská rozhraní
