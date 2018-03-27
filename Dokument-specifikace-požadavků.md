@@ -16,7 +16,7 @@ Sekundárně je tento dokument určen garantovi předmětu KIV/ZSWI, kterým je 
 ### 1.4 Rozsah projektu
 Cílem projektu je vytvořit funkční systém, který bude sloužit jako nástroj pro sestavování služeb SSC. Tento nástroj budou moci kromě správců používat i tutoři, kteří si v něm budou zapisovat služby v SSC, a studenti, kteří budou SSC navštěvovat a kteří v systému najdou aktuální rozpis služeb SSC.
 V systému budou tedy vymezeny 3 role. Role správce, tutora a studenta. 
-Systém bude umět automaticky vygenerovat rozpis služeb tutorů. Tento rozpis bude možné ručně upravit dle požadavků správce. Systém umožní registraci tutorů. V systému bude možné sledovat statistiky návštěvnosti SSC za určité období. Prostřednictví systému také půjde rozesílat emailové notifikace uživatelům. Studenti, kteří budou chtít SSC navštěvovat si budou moc v systému zjistit rozpis služeb SSC, popř. se přihlásit na nějakou extra lekci. 
+Systém bude umět automaticky vygenerovat rozpis služeb tutorů. Tento rozpis bude možné ručně upravit dle požadavků správce. Systém umožní registraci tutorů. V systému bude možné sledovat statistiky návštěvnosti SSC za určité období. Statistiky bude možné filtrovat podle fakult, podle předmětů a podle tutorů. Prostřednictvím systému také půjde rozesílat emailové notifikace uživatelům. Studenti, kteří budou chtít SSC navštěvovat si budou moci v systému zjistit rozpis služeb SSC, popř. se přihlásit na nějakou extra lekci. Studenti budou v systému vyplňovat dotazníky spokojenosti s výukou SSC. Tyto dotazníky bude následně možné vyexportovat do souboru. 
 
 ### 1.5 Odkazy
 Stávající webové stránky Student Support Centra: http://ssc.fav.zcu.cz/
@@ -29,6 +29,10 @@ Systém nahradí stávající statické webové stránky SSC. Obsah těchto webo
 
 ### 2.2 Funkce produktu
 * správa uživatelských rolí
+* možnost pro správce zrušit akceptovanou extra lekci 
+* možnost pro správce celý systém extra lekcí vypnout 
+* možnost pro správce editovat seznam vyučovaných předmětů
+* možnost pro správce editovat seznam absolvovaných předmětů
 * možnost notifikace uživatelů emailem 
 * možnost automatického sestavení rozpisu služeb tutorů (= rozvrhu)
 * možnost pro tutory zapsat si služby v SSC
@@ -36,6 +40,7 @@ Systém nahradí stávající statické webové stránky SSC. Obsah těchto webo
 * možnost pro přihlášené uživatele hlásit se na extra lekce
 * možnost pro přihlášené uživatele vyplnit zpětnou vazbu na lekci
 * možnost pro přihlášené uživatele vyplnit poptávkový formulář pro kontaktování tutora
+* možnost pro přihlášené uživatele zjistit, které jeho poptané extra lekce byly akceptovány 
 
 ### 2.3 Třídy uživatelů
 Správce:
@@ -108,8 +113,9 @@ Součástí systému bude služba pro emailové notifikace.
 ## 5. Další parametrické (mimofunkční) požadavky
 
 ### 5.1 Bezpečnostní požadavky
-Hesla v databázi budou zašifrována.
-Aplikace bude splňovat požadavky nařízení GDPR. 
+Aplikace bude splňovat požadavky nařízení GDPR.
+Systém nebude evidovat žádná hesla. 
+
 ### 5.2	Kvalitativní parametry
 Aplikace bude zabezpečena vůči špatným vstupům. Jestliže uživatel nevyplní povinný údaj či zadá údaj ve špatném formátu, aplikace mu neumožní odeslat data a upozorní ho na špatný vstup.
 
@@ -120,4 +126,8 @@ Aplikace bude zabezpečena vůči špatným vstupům. Jestliže uživatel nevypl
 * Web API – aplikační programové rozhraní aplikace
 * WebAuth - autentizační systém pro webové stránky a webové aplikace
 * GDPR - General Data Protection Regulation
+
+### 6.2 Dodatek B: Způsob zanášení změn do Dokumentu specifikace požadavků
+Změny v dokumenty mohou být projednávány elektronicky. Obě strany vždy musí poskytnout souhlas se změnami. 
+
 
