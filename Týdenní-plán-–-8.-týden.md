@@ -8,9 +8,7 @@
 -       Testovací plán (2h)
 ## Filip: 
 
--	Autorizace uživatelů – šifrování datového toku (3h)
--	Emailové notifikace: implementace služeb (2h)
--	Emailové notifikace: SMTP server (4h)
+-	Dokončování případů užití - Generování rozvrhu a individuální lekce (15h)
 
 ## Jakub:
 -	Implementace GUI – uživatelský profil (2h)
