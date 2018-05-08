@@ -11,7 +11,7 @@
 <div><p>
 	Otestování hlavního toku aplikace (tj. chování aplikace při správném používání).</p>
 </div><a name="toc_tc1038"></a><p>&nbsp;</p><div> <table class="tc" width="90%"><tbody><tr><th colspan="6">Test Case 1-1: TC.01.05.Schvalování tutorů&nbsp;<span style="font-size: 80%;">[Version  : 1]</span></th></tr>
-<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5">tauchenl</td></tr>
+<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5"></td></tr>
 <tr><td colspan="6"><span class="label">Summary:</span><br><p>
 	Testování práva správce schvalovat nové tutory.&nbsp;</p>
 </td></tr><tr><td colspan="6"><span class="label">Preconditions:</span><br><ol>
@@ -43,7 +43,7 @@
 </tbody></table>
 </div>
 <a name="toc_tc1041"></a><p>&nbsp;</p><div> <table class="tc" width="90%"><tbody><tr><th colspan="6">Test Case 1-2: TC.01.07.Schválení rozvrhových akcí&nbsp;<span style="font-size: 80%;">[Version  : 1]</span></th></tr>
-<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5">tauchenl</td></tr>
+<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5"></td></tr>
 <tr><td colspan="6"><span class="label">Summary:</span><br><p>
 	Testování práva správce schválit nové rozvrhové akce.&nbsp;</p>
 </td></tr><tr><td colspan="6"><span class="label">Preconditions:</span><br><ol>
@@ -71,7 +71,7 @@
 </tbody></table>
 </div>
 <a name="toc_tc1043"></a><p>&nbsp;</p><div> <table class="tc" width="90%"><tbody><tr><th colspan="6">Test Case 1-3: TC.01.13.Přidání novinky&nbsp;<span style="font-size: 80%;">[Version  : 1]</span></th></tr>
-<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5">tauchenl</td></tr>
+<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5"></td></tr>
 <tr><td colspan="6"><span class="label">Summary:</span><br><p>
 	Testování práva správce přidat novinku do sekce Novinky.</p>
 </td></tr><tr><td colspan="6"><span class="label">Preconditions:</span><br><ol>
@@ -105,7 +105,7 @@
 </tbody></table>
 </div>
 <a name="toc_tc1045"></a><p>&nbsp;</p><div> <table class="tc" width="90%"><tbody><tr><th colspan="6">Test Case 1-4: TC.01.12.Exportování zpětných vazeb&nbsp;<span style="font-size: 80%;">[Version  : 1]</span></th></tr>
-<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5">tauchenl</td></tr>
+<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5"></td></tr>
 <tr><td colspan="6"><span class="label">Summary:</span><br><p>
 	Testování práva správce exportovat zpětné vazby uživatelů do souboru formátu .csv.</p>
 </td></tr><tr><td colspan="6"><span class="label">Preconditions:</span><br><ol>
@@ -138,7 +138,7 @@
 </tbody></table>
 </div>
 <a name="toc_tc1049"></a><p>&nbsp;</p><div> <table class="tc" width="90%"><tbody><tr><th colspan="6">Test Case 1-6: TC.01.06.Vytváření rozvrhových akcí&nbsp;<span style="font-size: 80%;">[Version  : 1]</span></th></tr>
-<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5">tauchenl</td></tr>
+<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5"></td></tr>
 <tr><td colspan="6"><span class="label">Summary:</span><br><p>
 	Testování práva tutora vytvořit si vlastní rozvrhové akce.&nbsp;</p>
 </td></tr><tr><td colspan="6"><span class="label">Preconditions:</span><br><ol>
@@ -171,7 +171,7 @@
 </tbody></table>
 </div>
 <a name="toc_tc1051"></a><p>&nbsp;</p><div> <table class="tc" width="90%"><tbody><tr><th colspan="6">Test Case 1-7: TC.01.04.Podání přihlášky na roli tutora - ke schválení&nbsp;<span style="font-size: 80%;">[Version  : 1]</span></th></tr>
-<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5">tauchenl</td></tr>
+<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5"></td></tr>
 <tr><td colspan="6"><span class="label">Summary:</span><br><p>
 	Testování práva přihlášeného uživatele podat si přihlášku na roli tutora.</p>
 </td></tr><tr><td colspan="6"><span class="label">Preconditions:</span><br><ol>
@@ -209,7 +209,7 @@
 </tbody></table>
 </div>
 <a name="toc_tc1053"></a><p>&nbsp;</p><div> <table class="tc" width="90%"><tbody><tr><th colspan="6">Test Case 1-8: TC.01.10.Vyplnění dotazníku zpětné vazby&nbsp;<span style="font-size: 80%;">[Version  : 1]</span></th></tr>
-<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5">tauchenl</td></tr>
+<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5"></td></tr>
 <tr><td colspan="6"><span class="label">Summary:</span><br><p>
 	Testování práva přihlášeného uživatele vyplnit dotazník zpětné vazby k navštívené lekci.&nbsp;</p>
 </td></tr><tr><td colspan="6"><span class="label">Preconditions:</span><br><ol>
@@ -239,7 +239,7 @@
 </tbody></table>
 </div>
 <a name="toc_tc1055"></a><p>&nbsp;</p><div> <table class="tc" width="90%"><tbody><tr><th colspan="6">Test Case 1-9: TC.01.01.Prohlížení schválených rozvrhových akcí&nbsp;<span style="font-size: 80%;">[Version  : 1]</span></th></tr>
-<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5">tauchenl</td></tr>
+<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5"></td></tr>
 <tr><td colspan="6"><span class="label">Summary:</span><br><p>
 	Testování prohlížení schválených rozvrhových akcí.</p>
 </td></tr><tr><td colspan="6"><span class="label">Preconditions:</span><br><p>
@@ -268,7 +268,7 @@
 </tbody></table>
 </div>
 <a name="toc_tc1071"></a><p>&nbsp;</p><div> <table class="tc" width="90%"><tbody><tr><th colspan="6">Test Case 1-10: TC.01.02.Podání přihlášky na roli tutora - k zamítnutí&nbsp;<span style="font-size: 80%;">[Version  : 1]</span></th></tr>
-<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5">tauchenl</td></tr>
+<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5"></td></tr>
 <tr><td colspan="6"><span class="label">Summary:</span><br><p>
 	Testování práva přihlášeného uživatele podat si přihlášku na roli tutora.</p>
 </td></tr><tr><td colspan="6"><span class="label">Preconditions:</span><br><ol>
@@ -306,7 +306,7 @@
 </tbody></table>
 </div>
 <a name="toc_tc1089"></a><p>&nbsp;</p><div> <table class="tc" width="90%"><tbody><tr><th colspan="6">Test Case 1-12: TC.01.03.Zamítnutí tutorů&nbsp;<span style="font-size: 80%;">[Version  : 1]</span></th></tr>
-<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5">tauchenl</td></tr>
+<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5"></td></tr>
 <tr><td colspan="6"><span class="label">Summary:</span><br><p>
 	Testování práva správce zamítat nové tutory.&nbsp;</p>
 </td></tr><tr><td colspan="6"><span class="label">Preconditions:</span><br><ol>
@@ -338,7 +338,7 @@
 </tbody></table>
 </div>
 <a name="toc_tc1107"></a><p>&nbsp;</p><div> <table class="tc" width="90%"><tbody><tr><th colspan="6">Test Case 1-14: TC.01.08.Zrušení rozvrhových akcí&nbsp;<span style="font-size: 80%;">[Version  : 1]</span></th></tr>
-<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5">tauchenl</td></tr>
+<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5"></td></tr>
 <tr><td colspan="6"><span class="label">Summary:</span><br><p>
 	Testování práva správce zrušit rozvrhové akce.&nbsp;</p>
 </td></tr><tr><td colspan="6"><span class="label">Preconditions:</span><br><ol>
@@ -373,7 +373,7 @@
 </tbody></table>
 </div>
 <a name="toc_tc1114"></a><p>&nbsp;</p><div> <table class="tc" width="90%"><tbody><tr><th colspan="6">Test Case 1-15: TC.01.09.Vygenerování QR kódu pro feedback&nbsp;<span style="font-size: 80%;">[Version  : 1]</span></th></tr>
-<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5">tauchenl</td></tr>
+<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5"></td></tr>
 <tr><td colspan="6"><span class="label">Summary:</span><br><p>
 	Testování generování QR kódu/odkazu potřebného pro vyplnění feedbacku na lekci.&nbsp;</p>
 </td></tr><tr><td colspan="6"><span class="label">Preconditions:</span><br><ol>
@@ -407,7 +407,7 @@
 </tbody></table>
 </div>
 <a name="toc_tc1129"></a><p>&nbsp;</p><div> <table class="tc" width="90%"><tbody><tr><th colspan="6">Test Case 1-16: TC.01.11.Zobrazení zpětných vazeb&nbsp;<span style="font-size: 80%;">[Version  : 1]</span></th></tr>
-<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5">tauchenl</td></tr>
+<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5"></td></tr>
 <tr><td colspan="6"><span class="label">Summary:</span><br><p>
 	Testování práva správce prohlédnout si zpětné vazby uživatelů.</p>
 </td></tr><tr><td colspan="6"><span class="label">Preconditions:</span><br><ol>
@@ -440,7 +440,7 @@
 </tbody></table>
 </div>
 <a name="toc_tc1142"></a><p>&nbsp;</p><div> <table class="tc" width="90%"><tbody><tr><th colspan="6">Test Case 1-17: TC.01.14.Úprava novinky&nbsp;<span style="font-size: 80%;">[Version  : 1]</span></th></tr>
-<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5">tauchenl</td></tr>
+<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5"></td></tr>
 <tr><td colspan="6"><span class="label">Summary:</span><br><p>
 	Testování práva správce upravit novinku v sekci Novinky.</p>
 </td></tr><tr><td colspan="6"><span class="label">Preconditions:</span><br><ol>
@@ -472,7 +472,7 @@
 </tbody></table>
 </div>
 <a name="toc_tc1149"></a><p>&nbsp;</p><div> <table class="tc" width="90%"><tbody><tr><th colspan="6">Test Case 1-18: TC.01.15.Vymazání novinky&nbsp;<span style="font-size: 80%;">[Version  : 1]</span></th></tr>
-<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5">tauchenl</td></tr>
+<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5"></td></tr>
 <tr><td colspan="6"><span class="label">Summary:</span><br><p>
 	Testování práva správce vymazat novinku v sekci Novinky.</p>
 </td></tr><tr><td colspan="6"><span class="label">Preconditions:</span><br><ol>
@@ -502,7 +502,7 @@
 </tbody></table>
 </div>
 <a name="toc_tc1154"></a><p>&nbsp;</p><div> <table class="tc" width="90%"><tbody><tr><th colspan="6">Test Case 1-19: TC.01.00.Uživatelský profil&nbsp;<span style="font-size: 80%;">[Version  : 1]</span></th></tr>
-<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5">tauchenl</td></tr>
+<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5"></td></tr>
 <tr><td colspan="6"><span class="label">Summary:</span><br><p>
 	Testování viditelnosti uživatelského profilu.&nbsp;</p>
 </td></tr><tr><td colspan="6"><span class="label">Preconditions:</span><br><ol>
@@ -528,7 +528,7 @@
 </tbody></table>
 </div>
 <a name="toc_tc1158"></a><p>&nbsp;</p><div> <table class="tc" width="90%"><tbody><tr><th colspan="6">Test Case 1-20: TC.01.18.Úprava uživatele&nbsp;<span style="font-size: 80%;">[Version  : 1]</span></th></tr>
-<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5">tauchenl</td></tr>
+<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5"></td></tr>
 <tr><td colspan="6"><span class="label">Summary:</span><br><p>
 	Testování práva správce upravit detail uživatele.</p>
 </td></tr><tr><td colspan="6"><span class="label">Preconditions:</span><br><ol>
@@ -560,7 +560,7 @@
 </tbody></table>
 </div>
 <a name="toc_tc1165"></a><p>&nbsp;</p><div> <table class="tc" width="90%"><tbody><tr><th colspan="6">Test Case 1-21: TC.01.17.Vymazání předmětů&nbsp;<span style="font-size: 80%;">[Version  : 1]</span></th></tr>
-<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5">tauchenl</td></tr>
+<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5"></td></tr>
 <tr><td colspan="6"><span class="label">Summary:</span><br><p>
 	Testování práva správce vymazat vyučovaný/reálný předmět.&nbsp;</p>
 </td></tr><tr><td colspan="6"><span class="label">Preconditions:</span><br><ol>
@@ -590,7 +590,7 @@
 </tbody></table>
 </div>
 <a name="toc_tc1178"></a><p>&nbsp;</p><div> <table class="tc" width="90%"><tbody><tr><th colspan="6">Test Case 1-23: TC.01.16.Úprava předmětu&nbsp;<span style="font-size: 80%;">[Version  : 1]</span></th></tr>
-<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5">tauchenl</td></tr>
+<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5"></td></tr>
 <tr><td colspan="6"><span class="label">Summary:</span><br><p>
 	Testování práva správce upravit detail vyučovaného/reálného předmětu.&nbsp;</p>
 </td></tr><tr><td colspan="6"><span class="label">Preconditions:</span><br><ol>
@@ -622,7 +622,7 @@
 </tbody></table>
 </div>
 <a name="toc_tc1184"></a><p>&nbsp;</p><div> <table class="tc" width="90%"><tbody><tr><th colspan="6">Test Case 1-24: TC.01.19.Vymazání uživatele&nbsp;<span style="font-size: 80%;">[Version  : 1]</span></th></tr>
-<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5">tauchenl</td></tr>
+<tr><td width="20%" valign="top"><span class="label">Author:</span></td><td colspan="5"></td></tr>
 <tr><td colspan="6"><span class="label">Summary:</span><br><p>
 	Testování práva správce vymazat uživatele.&nbsp;</p>
 </td></tr><tr><td colspan="6"><span class="label">Preconditions:</span><br><ol>
